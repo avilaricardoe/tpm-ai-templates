@@ -34,7 +34,7 @@
 ## Scoring
 
 - Automated checks (exact match, parse, contains):
-- Judged checks, and who or what judges them:
+- Judged checks and the judge for each (human or model):
 - Judge spot-check cadence (if an LLM judges, a human samples it on a schedule):
 
 ## Sign-off
